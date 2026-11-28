@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-11-27T17:30:03.468107Z",
+  "fetched_at": "2026-11-28T16:13:27.088087Z",
   "source": "Tarrant County Clerk",
   "date_range": {
-    "start": "2026-11-20",
-    "end": "2026-11-27"
+    "start": "2026-11-21",
+    "end": "2026-11-28"
   },
   "total": 0,
   "with_address": 0,
